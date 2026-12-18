@@ -187,16 +187,16 @@ The SQL file included in this repository provides the database structure and any
 ![Login](screenshots/Login.png)
 
 ### Employee Dashboard
-![Employee Dashboard](screenshots/Employee Dashboard.png)
+![Employee Dashboard](screenshots/Dashboard.png)
 
 ### Add Employee
-![Add Employee](screenshots/Add Employee.png)
+![Add Employee](screenshots/Add-Employee.png)
 
 ### Search Employee
-![Search Employee](screenshots/Search Employee.png)
+![Search Employee](screenshots/Search-Employee.png)
 
 ### Edit Employee
-![Edit Employee](screenshots/Edit Employee.png)
+![Edit Employee](screenshots/Edit-Employee.png)
 
 ### CSV Export
 ![CSV Export](screenshots/CSV.png)
